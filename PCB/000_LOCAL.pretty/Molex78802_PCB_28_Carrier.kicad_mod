@@ -90,8 +90,8 @@
 		(uuid "356058f2-2a93-4f28-8316-06271d1673d7")
 	)
 	(fp_line
-		(start -6 -19)
-		(end -6.3 -19.3)
+		(start -6 -19.1)
+		(end -6.3 -19.4)
 		(stroke
 			(width 0.01)
 			(type solid)
@@ -100,8 +100,8 @@
 		(uuid "5ced5ffc-dd9d-49ee-9adf-2e7a96d1feaa")
 	)
 	(fp_line
-		(start -6 -19)
-		(end -6 -19.9)
+		(start -6 -19.1)
+		(end -6 -20)
 		(stroke
 			(width 0.01)
 			(type solid)
@@ -110,8 +110,8 @@
 		(uuid "9b9224b2-33c1-447f-ae48-ead454cb6faa")
 	)
 	(fp_line
-		(start -6 -19)
-		(end -5.7 -19.3)
+		(start -6 -19.1)
+		(end -5.7 -19.4)
 		(stroke
 			(width 0.01)
 			(type solid)
@@ -170,8 +170,8 @@
 		(uuid "ccde755d-016c-4004-a263-8d030b58eed5")
 	)
 	(fp_line
-		(start -4 -19)
-		(end -4.3 -19.3)
+		(start -4 -19.1)
+		(end -4.3 -19.4)
 		(stroke
 			(width 0.01)
 			(type solid)
@@ -180,8 +180,8 @@
 		(uuid "68c8b6be-fcb9-488e-a2fa-930b3a15390d")
 	)
 	(fp_line
-		(start -4 -19)
-		(end -4 -19.9)
+		(start -4 -19.1)
+		(end -4 -20)
 		(stroke
 			(width 0.01)
 			(type solid)
@@ -190,8 +190,8 @@
 		(uuid "351a39c5-1ea4-4dac-ad2e-29e34ebfa586")
 	)
 	(fp_line
-		(start -4 -19)
-		(end -3.7 -19.3)
+		(start -4 -19.1)
+		(end -3.7 -19.4)
 		(stroke
 			(width 0.01)
 			(type solid)
@@ -306,7 +306,7 @@
 			(justify left)
 		)
 	)
-	(fp_text user "0.7 border on bottom - 36.6 x 14.4 x 1.5 usable bottom"
+	(fp_text user "0.8 border on bottom - 36.6 x 14.4 x 1.5 usable bottom"
 		(at -5.5 -17 0)
 		(layer "Dwgs.User")
 		(uuid "50ba1276-1d6a-4ac5-892c-74fdd40ff662")
